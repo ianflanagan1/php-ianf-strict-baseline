@@ -2,9 +2,10 @@ version: '3'
 
 tasks:
   setup:
-    desc: Install dependencies from the lockfile
+    desc: Install dependencies from the lockfile and let direnv load the devbox environment
     cmds:
       - 'composer install --no-interaction'
+      - 'if command -v devbox >/dev/null && command -v direnv >/dev/null; then direnv allow; fi'
 
   check:
     desc: composer.json, php-ianf-strict-baseline verify, the tests (which include the conformance tests), PHPStan, deptrac, Pint, the rulebook listing and the COUPLED markers
