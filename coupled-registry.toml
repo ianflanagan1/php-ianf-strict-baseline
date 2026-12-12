@@ -13,7 +13,7 @@ files = ["//github.com/ianflanagan1/code-rulebook/rulebook/setups/ianf-strict/ru
 
 [reviewed."COUPLED:coverage-listing-schema:"]
 definition = "563fbdab97c74627"
-"COUPLED:coverage-listing-schema: rulebook-listing" = { block = "c5913b0b09b3bba4" }
+"COUPLED:coverage-listing-schema: rulebook-listing" = { block = "269afd52e8dce0ce" }
 
 [reviewed."COUPLED:tool-cache-dir:"]
 definition = "1f1b2682b4fd6d0c"

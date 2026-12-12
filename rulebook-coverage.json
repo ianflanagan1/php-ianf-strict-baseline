@@ -1,6 +1,7 @@
 {
     "language": "php",
-    "baseline": "ianflanagan1/php-ianf-strict-baseline",
+    "setup": "ianf-strict",
+    "manifest-unit": "ianflanagan1/php-ianf-strict-baseline",
     "roles": {
         "entrypoint": "By directory, not from the code: each script in bin/ and public/ is an entrypoint, whether or not it has statements outside its declarations. Its helpers are the functions it declares; a class only entrypoints use has no directory, and the checks tell none.",
         "driving-adapter": "By directory, not from the code: files under src/Adapters/Driving/, and classes of my dependencies in an \\Adapters\\Driving\\ namespace. The checks tell neither a driving adapter's entry from the helpers that serve its contract nor one driving adapter from another: every class there counts as a member.",

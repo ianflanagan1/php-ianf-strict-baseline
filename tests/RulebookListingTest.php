@@ -29,7 +29,7 @@ final class RulebookListingTest extends TestCase
     {
         $listing = json_decode(RulebookListing::json(), true, 512, JSON_THROW_ON_ERROR);
         $this->assertIsArray($listing);
-        $this->assertSame([], array_diff(array_keys($listing), ['language', 'baseline', 'roles', 'checks', 'clauses']));
+        $this->assertSame([], array_diff(array_keys($listing), ['language', 'setup', 'manifest-unit', 'roles', 'checks', 'clauses']));
         $this->assertIsArray($listing['checks']);
         foreach ($listing['checks'] as $id => $check) {
             $this->assertIsArray($check);
